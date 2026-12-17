@@ -1,0 +1,109 @@
+---
+title: "Claude connector"
+sidebarTitle: "Claude connector"
+description: "Check your agenda, send personal invites and handle requests from a conversation with Claude."
+---
+
+With the Tikk connector, you manage your agenda from a conversation with Claude. Ask what's coming up, find a free time, send someone a personal booking link or accept a request, in plain language and without opening Tikk.
+
+<Info>
+  Reading your agenda is free on every Tikk plan. Making changes, like sending
+  a personal invite or moving a booking, needs **Pro**. You also need a Claude
+  account.
+</Info>
+
+## How to connect Claude to Tikk
+
+<Steps>
+  <Step title="Copy the server URL">
+    In Tikk, go to **Apps → Claude** and copy the server URL:
+    `https://app.tikk.chat/mcp`
+  </Step>
+  <Step title="Add Tikk to Claude">
+    Go to [claude.ai](https://claude.ai) or open Claude Desktop. Open
+    **Customize → Connectors** and choose **Add custom connector**. Paste the
+    URL, name it Tikk and click **Add**.
+  </Step>
+  <Step title="Connect and allow access">
+    Click **Connect**, sign in to Tikk and click **Allow access**.
+  </Step>
+</Steps>
+
+That's it. Tikk now shows Claude as connected under **Apps → Claude**, and the connector works in Claude on the web, desktop and mobile.
+
+<Note>
+  On a Claude Team or Enterprise plan, an owner of your Claude organization may
+  need to add the connector first.
+</Note>
+
+<Tip>
+  **Using Claude Code?** If you're signed in with your Claude account,
+  connectors you added in Claude are available there too: run `/mcp` to check.
+  Otherwise, run `claude mcp add --transport http tikk https://app.tikk.chat/mcp`,
+  then `/mcp` to sign in.
+</Tip>
+
+## Checking your agenda
+
+Ask about your bookings and availability the way you'd ask a colleague:
+
+- "What's on my agenda tomorrow?"
+- "Who's coming in this week, and which ones are online?"
+- "When am I free for a 60-minute call next Tuesday?"
+- "Show me the details of my 3pm, including the meeting link."
+
+Free times come from your real availability: your working hours, buffers and busy times in your connected calendars. They match what your booking page offers.
+
+## Sending booking links
+
+Claude can create a [personal invite](/guides/personal-invites): a booking link for one person that stops working once they book.
+
+- "Send Marie a link for a one-hour intake."
+- "Make a link for my discovery call for tom@example.com that expires in a week."
+
+Tikk doesn't send the link itself. Claude gives it back to you, ready to paste in a message or in an email Claude drafts for you.
+
+## Handling requests and changes
+
+- "Do I have open requests?"
+- "Accept Tom's request for Thursday."
+- "Move my 3pm on Friday to Monday at 10."
+- "Cancel tomorrow's call with Sam and say I'm ill."
+
+These work exactly like doing it in Tikk: your calendar is updated and your booker gets the usual email straight away. Tikk tells Claude to check with you before it changes anything.
+
+## Frequently asked questions
+
+<AccordionGroup>
+  <Accordion title="Is the Claude connector free?">
+    Connecting and reading your agenda, availability and services is free on
+    every Tikk plan. Sending personal invites and accepting, declining, moving
+    or cancelling bookings needs Pro. On Free, Claude tells you when something
+    needs an upgrade and nothing changes.
+  </Accordion>
+  <Accordion title="What can't Claude do in Tikk?">
+    Claude can't change your services, availability or settings, cancel a
+    booking that was paid for, move a group session or see your earnings and
+    billing. A booking can only move to a time that's free.
+  </Accordion>
+  <Accordion title="Does Tikk see my conversations with Claude?">
+    No. Tikk only receives the requests Claude makes to your account, such as
+    "list the bookings for tomorrow". Your conversation stays in Claude.
+  </Accordion>
+  <Accordion title="What does Claude get access to?">
+    Only what it asks for while you use it: your profile, services,
+    availability and bookings, including your bookers' names and email
+    addresses. What Claude does with that is covered by your agreement with
+    Anthropic. See our [privacy policy](https://tikk.chat/privacy) for how
+    Tikk handles your data.
+  </Accordion>
+  <Accordion title="How do I disconnect Claude?">
+    Go to **Apps → Claude** and click **Disconnect**. This signs Claude out
+    everywhere you connected it, including Claude Code. You can also revoke
+    any app under **Settings → Connected Apps**.
+  </Accordion>
+  <Accordion title="Does it work with other AI assistants?">
+    Tikk uses the open Model Context Protocol (MCP). Other assistants that
+    support MCP connectors with sign-in can connect with the same server URL.
+  </Accordion>
+</AccordionGroup>

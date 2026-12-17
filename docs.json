@@ -71,7 +71,8 @@
           {
             "group": "Integrations",
             "pages": [
-              "guides/integrations"
+              "guides/integrations",
+              "guides/ai-assistants"
             ]
           },
           {
